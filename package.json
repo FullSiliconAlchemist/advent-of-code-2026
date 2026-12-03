@@ -4,5 +4,9 @@
   "type": "module",
   "scripts": {
     "solve": "node"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
   }
 }
